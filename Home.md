@@ -1,1 +1,3 @@
-Welcome to the PROG8560_A01_FarhanaRahman wiki!
+CAPSTONE Customers might prefer private repository for us to work on to save our code without having it in the open that is the code will be accessible only to me and the people I assign to. Client is looking for top SMS order bot and hence would not want the code to be shared. Effectively it's just a place to back-up our private code in a remote repository.
+
+But I would highlight that public repositories outweigh the needs for remote repositories. In capstone project, since multiple authors are writing a paper, then it's very easy for different authors to edit different portions at the same time without too much worry about conflicts. In addition, I work from a different machine, and it's convenient to have a single location to check in/check out from, so I don't have to worry about edits on my home machine versus my office machine versus a laptop and so on.
